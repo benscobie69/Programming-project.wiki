@@ -8,3 +8,9 @@ playermove = using keyPressed() and keyReleased() with true false variables for 
  if right key is pressed {
              then add the player xSpeed to player x position
 }
+
+class bullet = constructor ( x/y position, width/height, colour and speed)
+        
+                draw bullet (size, colour, position)
+                         
+
