@@ -1,2 +1,1 @@
-My game will be a top-down styled shooter. The player will be able to move around the canvas and shoot enemies that come towards them. The game will have a score system that goes up every time the player kills an enemy. After certain amounts of time the game difficulty will increase.
-
+My programming project will be a space-invaders type game. The player will move from side to side and shoot at enemies that come down vertically. If the player shoots an enemy then the score will increase by 1. If an enemy his the player than the game will stop and display their score.
