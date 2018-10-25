@@ -1,1 +1,1 @@
-My programming project will be a space-invaders type game. The player will move from side to side and shoot at enemies that come down vertically. If the player shoots an enemy then the score will increase by 1. If an enemy his the player than the game will stop and display their score.
+My programming project will be a space-invaders type game. The player will move from side to side and shoot at enemies that come down vertically. If the player shoots an enemy then the score will increase by 1. If an enemy hits the player then the game will stop and display their score.
